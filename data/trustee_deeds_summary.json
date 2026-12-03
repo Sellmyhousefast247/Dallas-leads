@@ -1,29 +1,80 @@
 {
- "generated_at": "2026-12-02T11:57:43.282261",
+ "generated_at": "2026-12-03T16:37:09.809370",
  "window": [
-  "2026-10-25",
-  "2026-11-29"
+  "2026-10-26",
+  "2026-11-30"
  ],
  "counties": {
   "dallas": {
-   "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://dallas.tx.publicsearch.us/results?department=RP&keywordSearch=false&searchOcrText=false&recordedDateRange=20261025%2C20261129&limit=50&offset=50&searchType=quickSearch&_docTypes=TD\", waiting until \"networkidle\"\n",
-   "deeds": 0,
+   "confirmed_codes": [
+    "TD",
+    "TR DEED"
+   ],
+   "deeds": 50,
    "with_consideration": 0,
-   "confirmed_codes": []
+   "with_principal": 0,
+   "with_mortgagor": 0,
+   "with_owner": 21,
+   "with_address": 21,
+   "enrichment": {
+    "visited": 50,
+    "ocr_ran": 0,
+    "got_price": 0,
+    "got_principal": 0,
+    "got_mortgagor": 0
+   },
+   "parcels": {
+    "api_missing": [],
+    "owner_hits": 0,
+    "legal_hits": 8,
+    "unmatched": 29,
+    "bulk_hits": 13,
+    "bulk_rows": 862744
+   },
+   "warning": null
   },
   "bexar": {
-   "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://bexar.tx.publicsearch.us/results?department=RP&searchType=quickSearch&searchValue=SUBSTITUTE+TRUSTEE&keywordSearch=false&searchOcrText=false&recordedDateRange=20261025%2C20261129&limit=50&offset=0\", waiting until \"networkidle\"\n",
-   "deeds": 0,
+   "confirmed_codes": [
+    "party:SUBSTITUTE TRUSTEE"
+   ],
+   "deeds": 6,
    "with_consideration": 0,
-   "confirmed_codes": []
+   "with_principal": 0,
+   "with_mortgagor": 0,
+   "with_owner": 0,
+   "with_address": 6,
+   "enrichment": {
+    "visited": 6,
+    "ocr_ran": 0,
+    "got_price": 0,
+    "got_principal": 0,
+    "got_mortgagor": 0
+   },
+   "parcels": {
+    "api_missing": [
+     "bexar"
+    ],
+    "owner_hits": 0,
+    "legal_hits": 0,
+    "unmatched": 0,
+    "bulk_hits": 0,
+    "bulk_rows": 862744
+   },
+   "warning": null
   },
   "tarrant": {
-   "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://tarrant.tx.publicsearch.us/results?department=RP&keywordSearch=false&searchOcrText=false&recordedDateRange=20261025%2C20261129&limit=50&offset=0&searchType=quickSearch&_docTypes=TR+DEED\", waiting until \"networkidle\"\n",
+   "confirmed_codes": [],
    "deeds": 0,
    "with_consideration": 0,
-   "confirmed_codes": []
+   "with_principal": 0,
+   "with_mortgagor": 0,
+   "with_owner": 0,
+   "with_address": 0,
+   "enrichment": {},
+   "parcels": {},
+   "warning": "tarrant: NO trustee-deed doc code confirmed \u2014 set TRUSTEE_DEED_CODES after checking that portal's document-type filter manually."
   }
  },
- "deeds": 0,
+ "deeds": 56,
  "with_consideration": 0
 }
