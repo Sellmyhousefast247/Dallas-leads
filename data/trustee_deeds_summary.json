@@ -1,23 +1,22 @@
 {
- "generated_at": "2026-12-03T16:37:09.809370",
+ "generated_at": "2026-12-04T22:10:29.669602",
  "window": [
-  "2026-10-26",
-  "2026-11-30"
+  "2026-10-27",
+  "2026-12-01"
  ],
  "counties": {
   "dallas": {
    "confirmed_codes": [
-    "TD",
     "TR DEED"
    ],
-   "deeds": 50,
+   "deeds": 1,
    "with_consideration": 0,
    "with_principal": 0,
    "with_mortgagor": 0,
-   "with_owner": 21,
-   "with_address": 21,
+   "with_owner": 0,
+   "with_address": 0,
    "enrichment": {
-    "visited": 50,
+    "visited": 1,
     "ocr_ran": 0,
     "got_price": 0,
     "got_principal": 0,
@@ -26,41 +25,24 @@
    "parcels": {
     "api_missing": [],
     "owner_hits": 0,
-    "legal_hits": 8,
-    "unmatched": 29,
-    "bulk_hits": 13,
+    "legal_hits": 0,
+    "unmatched": 1,
+    "bulk_hits": 0,
     "bulk_rows": 862744
    },
    "warning": null
   },
   "bexar": {
-   "confirmed_codes": [
-    "party:SUBSTITUTE TRUSTEE"
-   ],
-   "deeds": 6,
+   "confirmed_codes": [],
+   "deeds": 0,
    "with_consideration": 0,
    "with_principal": 0,
    "with_mortgagor": 0,
    "with_owner": 0,
-   "with_address": 6,
-   "enrichment": {
-    "visited": 6,
-    "ocr_ran": 0,
-    "got_price": 0,
-    "got_principal": 0,
-    "got_mortgagor": 0
-   },
-   "parcels": {
-    "api_missing": [
-     "bexar"
-    ],
-    "owner_hits": 0,
-    "legal_hits": 0,
-    "unmatched": 0,
-    "bulk_hits": 0,
-    "bulk_rows": 862744
-   },
-   "warning": null
+   "with_address": 0,
+   "enrichment": {},
+   "parcels": {},
+   "warning": "bexar: NO trustee-deed doc code confirmed \u2014 set TRUSTEE_DEED_CODES after checking that portal's document-type filter manually."
   },
   "tarrant": {
    "confirmed_codes": [],
@@ -75,6 +57,6 @@
    "warning": "tarrant: NO trustee-deed doc code confirmed \u2014 set TRUSTEE_DEED_CODES after checking that portal's document-type filter manually."
   }
  },
- "deeds": 56,
+ "deeds": 1,
  "with_consideration": 0
 }
