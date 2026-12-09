@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T03:38:19.412482",
+ "generated_at": "2026-12-09T00:23:43.015203",
  "window": [
-  "2026-10-31",
-  "2026-12-05"
+  "2026-11-01",
+  "2026-12-06"
  ],
  "counties": {
   "dallas": {
@@ -10,14 +10,14 @@
     "TD",
     "TR DEED"
    ],
-   "deeds": 1,
+   "deeds": 51,
    "with_consideration": 0,
    "with_principal": 0,
    "with_mortgagor": 0,
-   "with_owner": 0,
-   "with_address": 0,
+   "with_owner": 17,
+   "with_address": 17,
    "enrichment": {
-    "visited": 0,
+    "visited": 50,
     "ocr_ran": 0,
     "got_price": 0,
     "got_principal": 0,
@@ -26,9 +26,9 @@
    "parcels": {
     "api_missing": [],
     "owner_hits": 0,
-    "legal_hits": 0,
-    "unmatched": 1,
-    "bulk_hits": 0,
+    "legal_hits": 3,
+    "unmatched": 34,
+    "bulk_hits": 14,
     "bulk_rows": 862744
    },
    "warning": null
@@ -75,6 +75,6 @@
    "warning": "tarrant: NO trustee-deed doc code confirmed \u2014 set TRUSTEE_DEED_CODES after checking that portal's document-type filter manually."
   }
  },
- "deeds": 7,
+ "deeds": 57,
  "with_consideration": 1
 }
