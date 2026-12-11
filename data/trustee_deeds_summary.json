@@ -1,63 +1,29 @@
 {
- "generated_at": "2026-12-10T04:27:37.819611",
+ "generated_at": "2026-12-11T06:47:11.961358",
  "window": [
-  "2026-11-02",
-  "2026-12-07"
+  "2026-11-03",
+  "2026-12-08"
  ],
  "counties": {
   "dallas": {
-   "confirmed_codes": [
-    "TD",
-    "TR DEED"
-   ],
-   "deeds": 51,
+   "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://dallas.tx.publicsearch.us/results?department=RP&keywordSearch=false&searchOcrText=false&recordedDateRange=20261103%2C20261208&limit=50&offset=0&searchType=quickSearch&_docTypes=TD\", waiting until \"networkidle\"\n",
+   "deeds": 0,
    "with_consideration": 0,
-   "with_principal": 0,
-   "with_mortgagor": 0,
-   "with_owner": 18,
-   "with_address": 18,
-   "enrichment": {
-    "visited": 50,
-    "ocr_ran": 0,
-    "got_price": 0,
-    "got_principal": 0,
-    "got_mortgagor": 0
-   },
-   "parcels": {
-    "api_missing": [],
-    "owner_hits": 0,
-    "legal_hits": 4,
-    "unmatched": 33,
-    "bulk_hits": 14,
-    "bulk_rows": 862744
-   },
-   "warning": null
+   "confirmed_codes": []
   },
   "bexar": {
-   "confirmed_codes": [],
+   "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://bexar.tx.publicsearch.us/results?department=RP&searchType=quickSearch&searchValue=SUBSTITUTE+TRUSTEE&keywordSearch=false&searchOcrText=false&recordedDateRange=20261103%2C20261208&limit=50&offset=0\", waiting until \"networkidle\"\n",
    "deeds": 0,
    "with_consideration": 0,
-   "with_principal": 0,
-   "with_mortgagor": 0,
-   "with_owner": 0,
-   "with_address": 0,
-   "enrichment": {},
-   "parcels": {},
-   "warning": "bexar: NO trustee-deed doc code confirmed \u2014 set TRUSTEE_DEED_CODES after checking that portal's document-type filter manually."
+   "confirmed_codes": []
   },
   "tarrant": {
-   "confirmed_codes": [],
+   "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://tarrant.tx.publicsearch.us/results?department=RP&keywordSearch=false&searchOcrText=false&recordedDateRange=20261103%2C20261208&limit=50&offset=0&searchType=quickSearch&_docTypes=TD\", waiting until \"networkidle\"\n",
    "deeds": 0,
    "with_consideration": 0,
-   "with_principal": 0,
-   "with_mortgagor": 0,
-   "with_owner": 0,
-   "with_address": 0,
-   "enrichment": {},
-   "parcels": {},
-   "warning": "tarrant: NO trustee-deed doc code confirmed \u2014 set TRUSTEE_DEED_CODES after checking that portal's document-type filter manually."
+   "confirmed_codes": []
   }
  },
- "deeds": 51,
+ "deeds": 0,
  "with_consideration": 0
 }
