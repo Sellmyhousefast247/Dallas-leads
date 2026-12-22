@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T22:21:33.321997",
+ "generated_at": "2026-12-22T20:41:16.035189",
  "window": [
-  "2026-11-13",
-  "2026-12-18"
+  "2026-11-14",
+  "2026-12-19"
  ],
  "counties": {
   "dallas": {
@@ -13,8 +13,8 @@
    "with_consideration": 0,
    "with_principal": 0,
    "with_mortgagor": 0,
-   "with_owner": 21,
-   "with_address": 21,
+   "with_owner": 25,
+   "with_address": 25,
    "enrichment": {
     "visited": 49,
     "ocr_ran": 0,
@@ -25,9 +25,9 @@
    "parcels": {
     "api_missing": [],
     "owner_hits": 0,
-    "legal_hits": 3,
-    "unmatched": 29,
-    "bulk_hits": 18,
+    "legal_hits": 2,
+    "unmatched": 25,
+    "bulk_hits": 23,
     "bulk_rows": 862915
    },
    "warning": null
