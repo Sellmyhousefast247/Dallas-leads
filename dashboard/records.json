@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-29T21:08:11.205536",
+  "fetched_at": "2026-12-30T23:16:17.948063",
   "county": "Dallas",
   "source": "Dallas County, TX -- Clerk Portal (RP+FC) + DCAD Parcel API",
   "date_range": {
-    "start": "2026-12-19",
-    "end": "2026-12-26"
+    "start": "2026-12-20",
+    "end": "2026-12-27"
   },
   "total": 0,
   "new_7d": 0,
